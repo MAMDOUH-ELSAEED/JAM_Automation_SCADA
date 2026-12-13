@@ -1,0 +1,9 @@
+*.backup
+*_cred.json
+.env*
+node_modules/
+*.log
+*.rar
+*.zip
+settings.js
+.config*.json

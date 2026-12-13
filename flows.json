@@ -1,0 +1,1216 @@
+[
+    {
+        "id": "jam_tab_display",
+        "type": "tab",
+        "label": "JAM Display",
+        "disabled": false,
+        "info": "Dashboard widgets. Receives values from the Demo tab or the PLC tab through link nodes."
+    },
+    {
+        "id": "jam_tab_demo",
+        "type": "tab",
+        "label": "JAM Demo (enabled)",
+        "disabled": false,
+        "info": "Fake data so you can test the dashboard before any PLC is connected. Disable this tab when you enable the PLC tab."
+    },
+    {
+        "id": "jam_tab_plc",
+        "type": "tab",
+        "label": "JAM PLC (disabled)",
+        "disabled": true,
+        "info": "Real Modbus TCP path to TM200CE32R. Edit the PLC IP in the modbus-client node, then enable this tab and disable the Demo tab."
+    },
+    {
+        "id": "8b2b1f4116493dc7",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "75e0215736369f16",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#fcfcfd",
+            "primary": "#0d74ce",
+            "bgPage": "#f9f9fb",
+            "groupBg": "#ffffff",
+            "groupOutline": "#d9d9e0"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "e4808230a2e60c31",
+        "type": "ui-page",
+        "name": "Page 1",
+        "ui": "8b2b1f4116493dc7",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "75e0215736369f16",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "untabbedGroups": "tabs",
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "fd7f1601cf988b8c",
+        "type": "ui-group",
+        "name": "Group 1",
+        "page": "e4808230a2e60c31",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "jam_theme",
+        "type": "ui-theme",
+        "name": "JAM Dark",
+        "colors": {
+            "surface": "#20242b",
+            "primary": "#e87924",
+            "bgPage": "#10151d",
+            "groupBg": "#20242b",
+            "groupOutline": "#414956",
+            "groupText": "#e5e7eb",
+            "surfaceText": "#e5e7eb",
+            "pageTitleBarBackgroundColor": "#20242b",
+            "pageTitleBarTextColor": "#e5e7eb"
+        },
+        "sizes": {
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "8px",
+            "widgetGap": "12px",
+            "density": "default"
+        }
+    },
+    {
+        "id": "jam_p_main",
+        "type": "ui-page",
+        "name": "Main Dashboard",
+        "ui": "8b2b1f4116493dc7",
+        "path": "/main",
+        "icon": "dashboard",
+        "layout": "grid",
+        "theme": "jam_theme",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "jam_p_mon",
+        "type": "ui-page",
+        "name": "Monitoring",
+        "ui": "8b2b1f4116493dc7",
+        "path": "/monitoring",
+        "icon": "show_chart",
+        "layout": "grid",
+        "theme": "jam_theme",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 3,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "jam_p_ctl",
+        "type": "ui-page",
+        "name": "Control",
+        "ui": "8b2b1f4116493dc7",
+        "path": "/control",
+        "icon": "settings_remote",
+        "layout": "grid",
+        "theme": "jam_theme",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 4,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "jam_p_alm",
+        "type": "ui-page",
+        "name": "Alarms",
+        "ui": "8b2b1f4116493dc7",
+        "path": "/alarms",
+        "icon": "notifications_active",
+        "layout": "grid",
+        "theme": "jam_theme",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 5,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "jam_g_main",
+        "type": "ui-group",
+        "name": "Process",
+        "page": "jam_p_main",
+        "width": "12",
+        "height": "1",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "jam_g_stat",
+        "type": "ui-group",
+        "name": "Status",
+        "page": "jam_p_main",
+        "width": "12",
+        "height": "1",
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "jam_g_mon_t",
+        "type": "ui-group",
+        "name": "Temperature",
+        "page": "jam_p_mon",
+        "width": "12",
+        "height": "1",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "jam_g_mon_p",
+        "type": "ui-group",
+        "name": "Pressure",
+        "page": "jam_p_mon",
+        "width": "12",
+        "height": "1",
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "jam_g_ctl",
+        "type": "ui-group",
+        "name": "Machine commands (requests only)",
+        "page": "jam_p_ctl",
+        "width": "12",
+        "height": "1",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "jam_g_alm",
+        "type": "ui-group",
+        "name": "Alarm",
+        "page": "jam_p_alm",
+        "width": "12",
+        "height": "1",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "jam_mbclient",
+        "type": "modbus-client",
+        "z": "jam_tab_plc",
+        "name": "TM200CE32R",
+        "clienttype": "tcp",
+        "bufferCommands": true,
+        "stateLogEnabled": false,
+        "queueLogEnabled": false,
+        "failureLogEnabled": true,
+        "tcpHost": "plc.invalid",
+        "tcpPort": "502",
+        "tcpType": "DEFAULT",
+        "serialPort": "/dev/ttyUSB",
+        "serialType": "RTU-BUFFERD",
+        "serialBaudrate": "9600",
+        "serialDatabits": "8",
+        "serialStopbits": "1",
+        "serialParity": "none",
+        "serialConnectionDelay": "100",
+        "serialAsciiResponseStartDelimiter": "0x3A",
+        "unit_id": "255",
+        "commandDelay": "1",
+        "clientTimeout": "2000",
+        "reconnectOnTimeout": true,
+        "reconnectTimeout": "2000",
+        "parallelUnitIdsAllowed": true,
+        "showErrors": false,
+        "showWarnings": true,
+        "showLogs": true
+    },
+    {
+        "id": "jam_lin",
+        "type": "link in",
+        "z": "jam_tab_display",
+        "name": "values",
+        "links": [
+            "jam_lout_demo",
+            "jam_lout_plc"
+        ],
+        "x": 95,
+        "y": 100,
+        "wires": [
+            [
+                "jam_split"
+            ]
+        ]
+    },
+    {
+        "id": "jam_split",
+        "type": "function",
+        "z": "jam_tab_display",
+        "name": "Split values",
+        "func": "// msg.payload may carry any of: temperature, pressure, weight, motor, alarm, online\nconst p = msg.payload || {};\nconst out = [null, null, null, null, null, null, null, null];\nif ('temperature' in p) { out[0] = {payload: p.temperature, topic: 'Temperature'}; out[6] = {payload: p.temperature, topic: 'Temperature'}; }\nif ('pressure' in p)    { out[1] = {payload: p.pressure, topic: 'Pressure'}; out[7] = {payload: p.pressure, topic: 'Pressure'}; }\nif ('weight' in p)      { out[2] = {payload: p.weight}; }\nif ('motor' in p)       { out[3] = {payload: p.motor ? 'RUNNING' : 'STOPPED'}; }\nif ('online' in p)      { out[4] = {payload: p.online ? 'ONLINE' : 'OFFLINE'}; }\nif ('alarm' in p)       { out[5] = {payload: p.alarm === 0 ? 'NO ALARMS' : 'ALARM CODE ' + p.alarm}; }\nreturn out;",
+        "outputs": 8,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 290,
+        "y": 300,
+        "wires": [
+            [
+                "jam_w_temp"
+            ],
+            [
+                "jam_w_press"
+            ],
+            [
+                "jam_w_weight"
+            ],
+            [
+                "jam_w_motor"
+            ],
+            [
+                "jam_w_online"
+            ],
+            [
+                "jam_w_alarm"
+            ],
+            [
+                "jam_c_temp"
+            ],
+            [
+                "jam_c_press"
+            ]
+        ]
+    },
+    {
+        "id": "jam_w_temp",
+        "type": "ui-gauge",
+        "z": "jam_tab_display",
+        "name": "Temperature",
+        "group": "jam_g_main",
+        "order": 1,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "4",
+        "height": "4",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Temperature",
+        "units": "°C",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": 0,
+                "color": "#22c55e"
+            },
+            {
+                "from": 40,
+                "color": "#eab308"
+            },
+            {
+                "from": 70,
+                "color": "#ef4444"
+            }
+        ],
+        "min": 0,
+        "max": 100,
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 560,
+        "y": 60,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "jam_w_press",
+        "type": "ui-gauge",
+        "z": "jam_tab_display",
+        "name": "Air pressure",
+        "group": "jam_g_main",
+        "order": 2,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "4",
+        "height": "4",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Air pressure",
+        "units": "bar",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": 0,
+                "color": "#ef4444"
+            },
+            {
+                "from": 3,
+                "color": "#eab308"
+            },
+            {
+                "from": 5,
+                "color": "#22c55e"
+            },
+            {
+                "from": 8,
+                "color": "#ef4444"
+            }
+        ],
+        "min": 0,
+        "max": 10,
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 560,
+        "y": 110,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "jam_w_weight",
+        "type": "ui-text",
+        "z": "jam_tab_display",
+        "group": "jam_g_main",
+        "order": 3,
+        "width": "4",
+        "height": "1",
+        "name": "Weight (kg)",
+        "label": "Weight (kg)",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#e5e7eb",
+        "wrapText": false,
+        "className": "",
+        "x": 560,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "jam_w_motor",
+        "type": "ui-text",
+        "z": "jam_tab_display",
+        "group": "jam_g_stat",
+        "order": 1,
+        "width": "4",
+        "height": "1",
+        "name": "Motor",
+        "label": "Motor",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#e5e7eb",
+        "wrapText": false,
+        "className": "",
+        "x": 560,
+        "y": 210,
+        "wires": []
+    },
+    {
+        "id": "jam_w_online",
+        "type": "ui-text",
+        "z": "jam_tab_display",
+        "group": "jam_g_stat",
+        "order": 2,
+        "width": "4",
+        "height": "1",
+        "name": "PLC link",
+        "label": "PLC link",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#e5e7eb",
+        "wrapText": false,
+        "className": "",
+        "x": 560,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "jam_w_alarm",
+        "type": "ui-text",
+        "z": "jam_tab_display",
+        "group": "jam_g_alm",
+        "order": 1,
+        "width": "4",
+        "height": "1",
+        "name": "Alarm status",
+        "label": "Alarm status",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#e5e7eb",
+        "wrapText": false,
+        "className": "",
+        "x": 560,
+        "y": 310,
+        "wires": []
+    },
+    {
+        "id": "jam_c_temp",
+        "type": "ui-chart",
+        "z": "jam_tab_display",
+        "group": "jam_g_mon_t",
+        "name": "Temperature, last 15 min",
+        "label": "Temperature, last 15 min",
+        "order": 1,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "0",
+        "ymax": "100",
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 2,
+        "showLegend": false,
+        "removeOlder": 15,
+        "removeOlderUnit": "60",
+        "removeOlderPoints": "",
+        "colors": [
+            "#e87924",
+            "#1f77b4"
+        ],
+        "textColor": [
+            "#e5e7eb"
+        ],
+        "textColorDefault": false,
+        "gridColor": [
+            "#414956"
+        ],
+        "gridColorDefault": false,
+        "width": "12",
+        "height": "5",
+        "className": "",
+        "interpolation": "linear",
+        "x": 560,
+        "y": 380,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "jam_c_press",
+        "type": "ui-chart",
+        "z": "jam_tab_display",
+        "group": "jam_g_mon_p",
+        "name": "Pressure, last 15 min",
+        "label": "Pressure, last 15 min",
+        "order": 1,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "0",
+        "ymax": "10",
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 2,
+        "showLegend": false,
+        "removeOlder": 15,
+        "removeOlderUnit": "60",
+        "removeOlderPoints": "",
+        "colors": [
+            "#e87924",
+            "#1f77b4"
+        ],
+        "textColor": [
+            "#e5e7eb"
+        ],
+        "textColorDefault": false,
+        "gridColor": [
+            "#414956"
+        ],
+        "gridColorDefault": false,
+        "width": "12",
+        "height": "5",
+        "className": "",
+        "interpolation": "linear",
+        "x": 560,
+        "y": 430,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "jam_arm",
+        "type": "ui-switch",
+        "z": "jam_tab_display",
+        "name": "Arm commands",
+        "label": "Arm commands (30 s)",
+        "group": "jam_g_ctl",
+        "order": 1,
+        "width": "12",
+        "height": "1",
+        "passthru": true,
+        "decouple": false,
+        "topic": "arm",
+        "topicType": "str",
+        "style": "",
+        "className": "",
+        "layout": "row-spread",
+        "clickableArea": "switch",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 130,
+        "y": 520,
+        "wires": [
+            [
+                "jam_armfn"
+            ]
+        ]
+    },
+    {
+        "id": "jam_armfn",
+        "type": "function",
+        "z": "jam_tab_display",
+        "name": "Arm state + auto-off",
+        "func": "flow.set('armed', msg.payload === true);\nif (msg.payload !== true) { msg.reset = true; }   // switching off cancels the 30 s timer\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "x": 350,
+        "y": 520,
+        "wires": [
+            [
+                "jam_armtrig"
+            ]
+        ]
+    },
+    {
+        "id": "jam_armtrig",
+        "type": "trigger",
+        "z": "jam_tab_display",
+        "name": "Auto-off 30 s",
+        "op1": "",
+        "op2": "false",
+        "op1type": "nul",
+        "op2type": "bool",
+        "duration": "30",
+        "extend": true,
+        "overrideDelay": false,
+        "units": "s",
+        "reset": "",
+        "bytopic": "all",
+        "topic": "topic",
+        "outputs": 1,
+        "x": 560,
+        "y": 520,
+        "wires": [
+            [
+                "jam_armoff"
+            ]
+        ]
+    },
+    {
+        "id": "jam_armoff",
+        "type": "function",
+        "z": "jam_tab_display",
+        "name": "Disarm",
+        "func": "flow.set('armed', false);\nreturn {payload:false, topic:'arm'};",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "x": 740,
+        "y": 520,
+        "wires": [
+            [
+                "jam_arm"
+            ]
+        ]
+    },
+    {
+        "id": "jam_b_start",
+        "type": "ui-button",
+        "z": "jam_tab_display",
+        "group": "jam_g_ctl",
+        "name": "Start request",
+        "label": "Start request",
+        "order": 2,
+        "width": "4",
+        "height": "1",
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "1",
+        "payloadType": "num",
+        "topic": "Start request",
+        "topicType": "str",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 130,
+        "y": 580,
+        "wires": [
+            [
+                "jam_gate"
+            ]
+        ]
+    },
+    {
+        "id": "jam_b_stop",
+        "type": "ui-button",
+        "z": "jam_tab_display",
+        "group": "jam_g_ctl",
+        "name": "Stop request",
+        "label": "Stop request",
+        "order": 3,
+        "width": "4",
+        "height": "1",
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "2",
+        "payloadType": "num",
+        "topic": "Stop request",
+        "topicType": "str",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 130,
+        "y": 630,
+        "wires": [
+            [
+                "jam_gate"
+            ]
+        ]
+    },
+    {
+        "id": "jam_b_reset",
+        "type": "ui-button",
+        "z": "jam_tab_display",
+        "group": "jam_g_ctl",
+        "name": "Alarm reset request",
+        "label": "Alarm reset request",
+        "order": 4,
+        "width": "4",
+        "height": "1",
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "3",
+        "payloadType": "num",
+        "topic": "Alarm reset request",
+        "topicType": "str",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 130,
+        "y": 680,
+        "wires": [
+            [
+                "jam_gate"
+            ]
+        ]
+    },
+    {
+        "id": "jam_gate",
+        "type": "function",
+        "z": "jam_tab_display",
+        "name": "Command gate",
+        "func": "// Command gate: only lets a request through if \"Arm commands\" is on.\n// It sends ONE request code to the PLC command register. The PLC program decides if it is allowed.\nif (flow.get('armed') !== true) {\n    return [null, {payload: 'Command ignored: switch on \"Arm commands\" first.'}];\n}\nconst last = flow.get('lastCmd') || 0;\nif (Date.now() - last < 2000) {\n    return [null, {payload: 'Command ignored: wait 2 seconds between commands.'}];\n}\nflow.set('lastCmd', Date.now());\nconst names = {1: 'START', 2: 'STOP', 3: 'ALARM RESET'};\nconst code = Number(msg.payload);\nif (!names[code]) { return [null, {payload: 'Unknown command.'}]; }\nreturn [\n  {payload: {value: code, fc: 6, unitid: 255, address: 110, quantity: 1}, topic: 'cmd'},\n  {payload: names[code] + ' request sent to PLC (if the PLC tab is enabled).'}\n];",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "x": 360,
+        "y": 630,
+        "wires": [
+            [
+                "jam_lout_cmd"
+            ],
+            [
+                "jam_notif"
+            ]
+        ]
+    },
+    {
+        "id": "jam_lout_cmd",
+        "type": "link out",
+        "z": "jam_tab_display",
+        "name": "cmd to PLC",
+        "mode": "link",
+        "links": [
+            "jam_lin_cmd"
+        ],
+        "x": 540,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "jam_notif",
+        "type": "ui-notification",
+        "z": "jam_tab_display",
+        "ui": "8b2b1f4116493dc7",
+        "position": "top right",
+        "colorDefault": true,
+        "color": "#000000",
+        "displayTime": "4",
+        "showCountdown": true,
+        "outputs": 0,
+        "allowDismiss": true,
+        "dismissText": "Close",
+        "allowConfirm": false,
+        "confirmText": "Confirm",
+        "raw": false,
+        "className": "",
+        "name": "Command feedback",
+        "x": 550,
+        "y": 670,
+        "wires": []
+    },
+    {
+        "id": "jam_inj",
+        "type": "inject",
+        "z": "jam_tab_demo",
+        "name": "Every 2 s",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "2",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "1",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 100,
+        "wires": [
+            [
+                "jam_demofn"
+            ]
+        ]
+    },
+    {
+        "id": "jam_demofn",
+        "type": "function",
+        "z": "jam_tab_demo",
+        "name": "Fake values",
+        "func": "const t = Date.now() / 1000;\nconst temp = +(25 + 5 * Math.sin(t / 10)).toFixed(1);\nmsg.payload = {\n  temperature: temp,\n  pressure: +(5.2 + 0.3 * Math.sin(t / 7)).toFixed(2),\n  weight: Math.round(1250 + 100 * Math.sin(t / 8)),\n  motor: Math.sin(t / 5) > 0,\n  alarm: Math.sin(t / 40) > 0.95 ? 7 : 0,\n  online: true\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "x": 330,
+        "y": 100,
+        "wires": [
+            [
+                "jam_lout_demo"
+            ]
+        ]
+    },
+    {
+        "id": "jam_lout_demo",
+        "type": "link out",
+        "z": "jam_tab_demo",
+        "name": "demo values",
+        "mode": "link",
+        "links": [
+            "jam_lin"
+        ],
+        "x": 520,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "jam_mbread",
+        "type": "modbus-read",
+        "z": "jam_tab_plc",
+        "name": "Read %MW100..%MW105",
+        "topic": "",
+        "showStatusActivities": true,
+        "logIOActivities": false,
+        "showErrors": true,
+        "showWarnings": true,
+        "unitid": "255",
+        "dataType": "HoldingRegister",
+        "adr": "100",
+        "quantity": "6",
+        "rate": "1",
+        "rateUnit": "s",
+        "delayOnStart": false,
+        "enableDeformedMessages": false,
+        "startDelayTime": "",
+        "server": "jam_mbclient",
+        "useIOFile": false,
+        "ioFile": "",
+        "useIOForPayload": false,
+        "emptyMsgOnFail": false,
+        "x": 170,
+        "y": 100,
+        "wires": [
+            [
+                "jam_scale"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "jam_scale",
+        "type": "function",
+        "z": "jam_tab_plc",
+        "name": "Scale registers",
+        "func": "// Register map (edit to match YOUR PLC program):\n// %MW100 temperature x10   %MW101 pressure x100   %MW102 weight kg\n// %MW103 motor running (0/1)   %MW104 alarm code   %MW105 heartbeat\nconst r = msg.payload;\nif (!Array.isArray(r) || r.length < 6) { return null; }\nconst s16 = v => (v > 32767 ? v - 65536 : v);   // signed 16-bit\nmsg.payload = {\n  temperature: s16(r[0]) / 10,\n  pressure: s16(r[1]) / 100,\n  weight: s16(r[2]),\n  motor: r[3] === 1,\n  alarm: r[4],\n  online: true\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "x": 410,
+        "y": 100,
+        "wires": [
+            [
+                "jam_lout_plc",
+                "jam_wd"
+            ]
+        ]
+    },
+    {
+        "id": "jam_wd",
+        "type": "trigger",
+        "z": "jam_tab_plc",
+        "name": "Offline if silent 5 s",
+        "op1": "",
+        "op2": "false",
+        "op1type": "nul",
+        "op2type": "bool",
+        "duration": "5",
+        "extend": true,
+        "overrideDelay": false,
+        "units": "s",
+        "reset": "",
+        "bytopic": "all",
+        "topic": "topic",
+        "outputs": 1,
+        "x": 640,
+        "y": 160,
+        "wires": [
+            [
+                "jam_offfn"
+            ]
+        ]
+    },
+    {
+        "id": "jam_offfn",
+        "type": "function",
+        "z": "jam_tab_plc",
+        "name": "Mark offline",
+        "func": "return {payload:{online:false}};",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "x": 850,
+        "y": 160,
+        "wires": [
+            [
+                "jam_lout_plc"
+            ]
+        ]
+    },
+    {
+        "id": "jam_lout_plc",
+        "type": "link out",
+        "z": "jam_tab_plc",
+        "name": "PLC values",
+        "mode": "link",
+        "links": [
+            "jam_lin"
+        ],
+        "x": 690,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "jam_lin_cmd",
+        "type": "link in",
+        "z": "jam_tab_plc",
+        "name": "cmd from dashboard",
+        "links": [
+            "jam_lout_cmd"
+        ],
+        "x": 110,
+        "y": 320,
+        "wires": [
+            [
+                "jam_mbwrite"
+            ]
+        ]
+    },
+    {
+        "id": "jam_mbwrite",
+        "type": "modbus-flex-write",
+        "z": "jam_tab_plc",
+        "name": "Write command word %MW110",
+        "showStatusActivities": true,
+        "showErrors": true,
+        "showWarnings": true,
+        "server": "jam_mbclient",
+        "emptyMsgOnFail": false,
+        "keepMsgProperties": false,
+        "delayOnStart": false,
+        "startDelayTime": "",
+        "x": 340,
+        "y": 320,
+        "wires": [
+            [],
+            []
+        ]
+    },
+    {
+        "id": "jam_cmt",
+        "type": "comment",
+        "z": "jam_tab_plc",
+        "name": "The PLC program must clear %MW110 after it reads it, and check E-stop/interlocks itself.",
+        "info": "",
+        "x": 330,
+        "y": 380,
+        "wires": []
+    }
+]

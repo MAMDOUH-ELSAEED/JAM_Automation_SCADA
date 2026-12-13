@@ -1,0 +1,12 @@
+{
+    "name": "JAM_Automation_SCADA",
+    "description": "Industrial Automation Web SCADA System",
+    "version": "0.0.1",
+    "dependencies": {},
+    "node-red": {
+        "settings": {
+            "flowFile": "flows.json",
+            "credentialsFile": "flows_cred.json"
+        }
+    }
+}
